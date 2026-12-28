@@ -17,7 +17,8 @@ Analyze text and extract useful statistics.
 ### 2. JSON Formatter
 Format and organize JSON data for improved readability.
 - JSON formatting and indentation
-- Structured output
+- JSON minification
+- Optional key sorting
 - JSON validation
 
 ### 3. Password Generator
@@ -45,10 +46,12 @@ Analyze CSV files and generate useful statistics.
 
 ### 7. Markdown Converter
 Convert basic Markdown syntax into HTML.
-- Heading conversion
-- Paragraph conversion
+- Heading and paragraph conversion
 - Bold and italic formatting
-- Unordered list conversion
+- Ordered and unordered lists
+- Inline code and fenced code blocks
+- Link conversion with unsafe URL handling
+- HTML escaping
 
 ## Project Structure
 
@@ -93,7 +96,7 @@ The repository also uses GitHub Actions to automatically execute tests when chan
 
 ## Requirements
 
-- Python 3.8+
+- Python 3.11+
 - No external dependencies for the core utilities.
 
 ## License
